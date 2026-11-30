@@ -1,6 +1,6 @@
 /* 자동 생성 파일이에요. 직접 고치지 말고 `python3 tools/update_data.py` 로 갱신하세요. */
 window.TREASURE_DATA = {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "source": "https://www.cookierunhub.com/encyclopedia?tab=treasures",
   "imageBase": "https://www.cookierunhub.com/",
   "items": [
@@ -657,6 +657,8 @@ window.TREASURE_DATA = {
     {"id":939,"name":"모범생의 삼색 볼펜","grade":"S","cat":"gacha","evo":null,"img":"game_item_ff9906b323.webp","src":"uploads/treasures/game_item_ff9906b323.webp","ability":"생명물약 획득시 광속질주 0.3~0.5초\n광속질주시 30~80% 확률로 은화를 금화로 변경 (변경 최대 개수 제한 있음)"},
     {"id":940,"name":"멋드러진 트렌치 코트","grade":"S","cat":"gacha","evo":937,"img":"game_item_dc01bb30f2.webp","src":"uploads/treasures/game_item_dc01bb30f2.webp","ability":"일반성공시 :\n• 체력감소 15~20% 느림\n• 거대화시 모든 젤리 300~500점 추가\n대성공시 :\n• 체력감소 17~22% 느림\n• 거대화시 모든 젤리 350~550점 추가"},
     {"id":941,"name":"정성스레 포장한 선물 소포","grade":"S","cat":"gacha","evo":938,"img":"game_item_87c8fcd480.webp","src":"uploads/treasures/game_item_87c8fcd480.webp","ability":"일반성공시 :\n• 체력이 60~80 증가\n• 체력회복량 9~11% 증가\n대성공시 :\n• [대성 보물능력 1]\n• [대성 보물능력 2]"},
-    {"id":942,"name":"장인의 고급 만년필","grade":"S","cat":"gacha","evo":939,"img":"game_item_ce365f10a5.webp","src":"uploads/treasures/game_item_ce365f10a5.webp","ability":"일반성공시 :\n• 생명물약 획득시 광속질주 0.5~0.8초\n• 광속질주시 40~90% 확률로 은화를 금화로 변경 (변경 최대 개수 제한 있음)\n대성공시 :\n• [대성 보물능력 1]\n• [대성 보물능력 2]"}
+    {"id":942,"name":"장인의 고급 만년필","grade":"S","cat":"gacha","evo":939,"img":"game_item_ce365f10a5.webp","src":"uploads/treasures/game_item_ce365f10a5.webp","ability":"일반성공시 :\n• 생명물약 획득시 광속질주 0.5~0.8초\n• 광속질주시 40~90% 확률로 은화를 금화로 변경 (변경 최대 개수 제한 있음)\n대성공시 :\n• [대성 보물능력 1]\n• [대성 보물능력 2]"},
+    {"id":943,"name":"눈사람맛 쿠키의 오똑한 콘","grade":"S","cat":"cookie","evo":null,"img":"game_item_5eb40ec730.webp","src":"uploads/treasures/game_item_5eb40ec730.webp","ability":"거대화시 체력감소 5~8% 느림\n거대화시 모든 젤리 100~150점 추가"},
+    {"id":944,"name":"초코설기맛 쿠키의 딸기 초코 나침반","grade":"S","cat":"cookie","evo":null,"img":"game_item_270f98437e.webp","src":"uploads/treasures/game_item_270f98437e.webp","ability":"초코케이크 젤리 500~1,000점 추가\n기본속도 2~6% 증가"}
   ]
 };
