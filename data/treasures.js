@@ -1,6 +1,6 @@
 /* 자동 생성 파일이에요. 직접 고치지 말고 `python3 tools/update_data.py` 로 갱신하세요. */
 window.TREASURE_DATA = {
-  "updated": "2026-12-06",
+  "updated": "2026-12-12",
   "source": "https://www.cookierunhub.com/encyclopedia?tab=treasures",
   "imageBase": "https://www.cookierunhub.com/",
   "items": [
@@ -636,7 +636,7 @@ window.TREASURE_DATA = {
     {"id":836,"name":"다람쥐의 보글보글 버블건","grade":"S","cat":"gacha","evo":null,"img":"tr_ga183.png","src":"images/treasures/tr_ga183.png","ability":"체력감소 3~5% 느림 체력회복량 5.5~10% 증가"},
     {"id":919,"name":"파스스 유령 머랭","grade":"S","cat":"gacha","evo":null,"img":"game_item_2b4d7ce1a9.webp","src":"uploads/treasures/game_item_2b4d7ce1a9.webp","ability":"• 거대화/광속질주 시 기본속도 4~6% 증가\n• 초미니자력"},
     {"id":920,"name":"출처 불명 눈알 사탕","grade":"S","cat":"gacha","evo":null,"img":"game_item_68e737ab49.webp","src":"uploads/treasures/game_item_68e737ab49.webp","ability":"• 충돌 시 1초 동안 광속질주 + 경험치 파티 (2회발동)\n• 경험치 2~7% 보너스"},
-    {"id":921,"name":"랜턴이 되고싶었단호박","grade":"S","cat":"gacha","evo":null,"img":"game_item_e35fcc1a0b.webp","src":"uploads/treasures/game_item_e35fcc1a0b.webp","ability":"• 충돌 직전 모든 장애물을 파괴 1회\n• 구출/부활(체력 25) 총 1~3회"},
+    {"id":921,"name":"랜턴이 되고싶었단호박","grade":"S","cat":"gacha","evo":null,"img":"game_item_e35fcc1a0b.webp","src":"uploads/treasures/game_item_e35fcc1a0b.webp","ability":"• 충돌 직전 모든 장애물을 파괴 1회\n• 구출/부활(체력 25) 총 1~4회"},
     {"id":922,"name":"으스스 절규의 바나나","grade":"S","cat":"gacha","evo":919,"img":"game_item_ab07c503d3.webp","src":"uploads/treasures/game_item_ab07c503d3.webp","ability":"일반성공시 :\n• 거대화/광속질주 시 기본속도 9~11% 증가\n• 초미니자력\n대성공시 :\n• 거대화/광속질주 시 기본속도 10~12% 증가\n• 초미니자력"},
     {"id":923,"name":"끈적끈적 눈알 사탕 주스","grade":"S","cat":"gacha","evo":920,"img":"game_item_aa2a422d4b.webp","src":"uploads/treasures/game_item_aa2a422d4b.webp","ability":"일반성공시 :\n• 충돌 시 1.3초 동안 광속질주 + 경험치 파티 (2회발동)\n• 경험치 4~9% 보너스\n대성공시 :\n• 충돌 시 1.5초 동안 광속질주 + 경험치 파티 (2회 발동)\n• 경험치 5~10% 보너스"},
     {"id":924,"name":"전화위복 호박 인절미","grade":"S","cat":"gacha","evo":921,"img":"game_item_4b6f7aa1bf.webp","src":"uploads/treasures/game_item_4b6f7aa1bf.webp","ability":"일반성공시 :\n• 충돌 직전 모든 장애물을 파괴 2회\n• 구출/부활(체력 35) 총 1~4회\n대성공시 :\n• 충돌 직전 모든 장애물을 파괴 2회\n• 구출/부활(체력 40) 총 1~4회"},
