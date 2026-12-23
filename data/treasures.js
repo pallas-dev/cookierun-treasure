@@ -1,6 +1,6 @@
 /* 자동 생성 파일이에요. 직접 고치지 말고 `python3 tools/update_data.py` 로 갱신하세요. */
 window.TREASURE_DATA = {
-  "updated": "2026-12-12",
+  "updated": "2026-12-23",
   "source": "https://www.cookierunhub.com/encyclopedia?tab=treasures",
   "imageBase": "https://www.cookierunhub.com/",
   "items": [
@@ -660,6 +660,15 @@ window.TREASURE_DATA = {
     {"id":942,"name":"장인의 고급 만년필","grade":"S","cat":"gacha","evo":939,"img":"game_item_ce365f10a5.webp","src":"uploads/treasures/game_item_ce365f10a5.webp","ability":"일반성공시 :\n• 생명물약 획득시 광속질주 0.5~0.8초\n• 광속질주시 40~90% 확률로 은화를 금화로 변경 (변경 최대 개수 제한 있음)\n대성공시 :\n• [대성 보물능력 1]\n• [대성 보물능력 2]"},
     {"id":943,"name":"눈사람맛 쿠키의 오똑한 콘","grade":"S","cat":"cookie","evo":null,"img":"game_item_5eb40ec730.webp","src":"uploads/treasures/game_item_5eb40ec730.webp","ability":"거대화시 체력감소 5~8% 느림\n거대화시 모든 젤리 100~150점 추가"},
     {"id":944,"name":"초코설기맛 쿠키의 딸기 초코 나침반","grade":"S","cat":"cookie","evo":null,"img":"game_item_270f98437e.webp","src":"uploads/treasures/game_item_270f98437e.webp","ability":"초코케이크 젤리 500~1,000점 추가\n기본속도 2~6% 증가"},
-    {"id":945,"name":"초코 도로마리의 초코크림 잉크","grade":"S","cat":"pet","evo":null,"img":"","src":"","ability":"-강화 수치에 따라 체력이 30~50 증가\n-강화 수치에 따라 체력회복량 5~8% 증가"}
+    {"id":945,"name":"초코 도로마리의 초코크림 잉크","grade":"S","cat":"pet","evo":null,"img":"","src":"","ability":"-강화 수치에 따라 체력이 30~50 증가\n-강화 수치에 따라 체력회복량 5~8% 증가"},
+    {"id":949,"name":"포근한 체크목도리","grade":"S","cat":"gacha","evo":null,"img":"game_item_298e3a4c2f.webp","src":"uploads/treasures/game_item_298e3a4c2f.webp","ability":"꼬마 자력 초급~9단\n구출/부활(체력 25~35) 2회"},
+    {"id":950,"name":"포근포근 체크 망토 담요","grade":"S","cat":"gacha","evo":949,"img":"game_item_78e247fe57.webp","src":"uploads/treasures/game_item_78e247fe57.webp","ability":"일반성공시 :\n• 꼬마 자력 초급~9단\n• 구출/부활(체력 30~40) 2회\n대성공시 :\n• 꼬마 자력 초급~9단\n• 구출/부활(체력 35~45) 2회"},
+    {"id":951,"name":"난롯불에 구운 밤","grade":"S","cat":"gacha","evo":null,"img":"game_item_377f34316b.webp","src":"uploads/treasures/game_item_377f34316b.webp","ability":"펫 쿨타임 3~5% 감소\n체력감소 3~5% 느림"},
+    {"id":952,"name":"따끈따근 겨울 간식 세트","grade":"S","cat":"gacha","evo":951,"img":"game_item_6d4e1adc13.webp","src":"uploads/treasures/game_item_6d4e1adc13.webp","ability":"일반성공시 :\n• 펫 쿨타임 7~9% 감소\n• 체력감소 6~8% 느림\n대성공시 :\n• 펫 쿨타임 8~10% 감소\n• 체력감소 7~9% 느림"},
+    {"id":953,"name":"앗 뜨거 휴대용 핫팩","grade":"S","cat":"gacha","evo":null,"img":"game_item_0e29fa1f33.webp","src":"uploads/treasures/game_item_0e29fa1f33.webp","ability":"구출/부활(체력 10) 총 2~4회\n장애물 파괴 시 7,300~10,000점 추가"},
+    {"id":954,"name":"후끈후끈 충전식 손난로","grade":"S","cat":"gacha","evo":953,"img":"game_item_96bb87fc39.webp","src":"uploads/treasures/game_item_96bb87fc39.webp","ability":"일반성공시 :\n• 구출/부활(체력 15) 총 2~4회\n• 장애물 파괴 시 14,300~17,000점 추가\n대성공시 :\n• 구출/부활(체력 20) 총 2~4회\n• 장애물 파괴 시 15,300~18,000점 추가"},
+    {"id":955,"name":"목화맛 쿠키의 이야기책","grade":"S","cat":"cookie","evo":null,"img":"game_item_fcbb03ea1d.webp","src":"uploads/treasures/game_item_fcbb03ea1d.webp","ability":"소환수 탑승시 체력감소 11~20% 느림\n양털 젤리 900~1,100점 추가"},
+    {"id":956,"name":"모카 뜨개양의 털공 바구니","grade":"S","cat":"pet","evo":null,"img":"game_item_d2984979a1.webp","src":"uploads/treasures/game_item_d2984979a1.webp","ability":"체력회복량 4~5% 증가\n솜털 젤리 600~800점 추가"},
+    {"id":957,"name":"다람쥐의 크리스마스 캔들 홀더","grade":"S","cat":"squirrel","evo":null,"img":"game_item_f8ef881d90.webp","src":"uploads/treasures/game_item_f8ef881d90.webp","ability":"부활시 1.5~2.5초 동안 거대화(중첩적용X)\n부활시 1.5~2.5초 동안 광속질주(중첩적용X)"}
   ]
 };
