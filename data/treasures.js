@@ -1,6 +1,6 @@
 /* 자동 생성 파일이에요. 직접 고치지 말고 `python3 tools/update_data.py` 로 갱신하세요. */
 window.TREASURE_DATA = {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "https://www.cookierunhub.com/encyclopedia?tab=treasures",
   "imageBase": "https://www.cookierunhub.com/",
   "items": [
@@ -676,6 +676,7 @@ window.TREASURE_DATA = {
     {"id":954,"name":"후끈후끈 충전식 손난로","grade":"S","cat":"gacha","evo":953,"img":"game_item_96bb87fc39.webp","src":"uploads/treasures/game_item_96bb87fc39.webp","ability":"일반성공시 :\n• 구출/부활(체력 15) 총 2~4회\n• 장애물 파괴 시 14,300~17,000점 추가\n대성공시 :\n• 구출/부활(체력 20) 총 2~4회\n• 장애물 파괴 시 15,300~18,000점 추가"},
     {"id":955,"name":"목화맛 쿠키의 이야기책","grade":"S","cat":"cookie","evo":null,"img":"game_item_fcbb03ea1d.webp","src":"uploads/treasures/game_item_fcbb03ea1d.webp","ability":"소환수 탑승시 체력감소 11~20% 느림\n양털 젤리 900~1,100점 추가"},
     {"id":956,"name":"모카 뜨개양의 털공 바구니","grade":"S","cat":"pet","evo":null,"img":"game_item_d2984979a1.webp","src":"uploads/treasures/game_item_d2984979a1.webp","ability":"체력회복량 4~5% 증가\n솜털 젤리 600~800점 추가"},
-    {"id":957,"name":"다람쥐의 크리스마스 캔들 홀더","grade":"S","cat":"squirrel","evo":null,"img":"game_item_f8ef881d90.webp","src":"uploads/treasures/game_item_f8ef881d90.webp","ability":"부활시 1.5~2.5초 동안 거대화(중첩적용X)\n부활시 1.5~2.5초 동안 광속질주(중첩적용X)"}
+    {"id":957,"name":"다람쥐의 크리스마스 캔들 홀더","grade":"S","cat":"squirrel","evo":null,"img":"game_item_f8ef881d90.webp","src":"uploads/treasures/game_item_f8ef881d90.webp","ability":"부활시 1.5~2.5초 동안 거대화(중첩적용X)\n부활시 1.5~2.5초 동안 광속질주(중첩적용X)"},
+    {"id":960,"name":"서리여왕 쿠키의 응축된 서리 결정","grade":"S","cat":"cookie","evo":null,"img":"condensed_frost_crystal.webp","src":"uploads/treasures/condensed_frost_crystal.webp","ability":"-강화 수치에 따라 체력 20으로 부활 1~3회\n-강화 수치에 따라 장애물 파괴 시 6300~9000점 추가"}
   ]
 };
